@@ -46,6 +46,12 @@ Cada push nesta branch gera um APK novo pelo GitHub Actions:
 
 **[ClinicaVidaPlus.apk (adriel-lint)](https://github.com/miltonwagner/P2-projeto-clinica-medica-android/releases/download/apk-adriel-lint/ClinicaVidaPlus.apk)**
 
+Aponte a câmera do celular para o QR code para baixar o APK:
+
+| adriel-lint | master |
+|:---:|:---:|
+| <img src="docs/qr/qr-apk-adriel-lint.png" width="180" alt="QR APK adriel-lint"> | <img src="docs/qr/qr-apk-master.png" width="180" alt="QR APK master"> |
+
 O app avisa sozinho quando sai uma versão nova ("Atualizar aplicativo?"), baixa e instala por cima.
 
 ---
